@@ -20,6 +20,7 @@
   * [v0.4.1 (2026-10-06)](#v041--2026-10-06-)
   * [v0.4.2 (2026-10-20)](#v042--2026-10-20-)
   * [v0.5.0 (2026-10-20)](#v050--2026-10-20-)
+  * [v0.5.1 (TBD)](#v051--tbd-)
 <!-- TOC -->
 
 </details>
@@ -259,3 +260,9 @@
 ## [v0.5.0 (2026-10-20)](https://github.com/scalpelspace/mc_stepper/releases/tag/v0.5.0)
 
 - Add MIT LICENSE file.
+
+---
+
+## [v0.5.1 (TBD)](https://github.com/scalpelspace/mc_stepper/releases/tag/v0.5.1)
+
+- Update documentation.
