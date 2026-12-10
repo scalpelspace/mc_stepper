@@ -442,6 +442,7 @@ static void can_rx_version_get(const can_header_t *header,
 }
 
 /** Public functions. *********************************************************/
+
 void can_stepper_reconfig_run(void) {
   // Currents: update VREF DAC and IHOLD/IRUN/IHOLDDELAY.
   if (currents_pending) {
