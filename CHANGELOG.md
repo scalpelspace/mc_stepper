@@ -276,5 +276,5 @@
     - Add missing zeroing of variables.
     - Optimize imports.
     - Minor comment fixes.
-- Update `mc_stepper_driver` to tagged version v0.6.0.
+- Update `mc_stepper_driver` to tagged version v0.4.0.
     - Propagate `can_driver` changes to enforce `const` on `can_rx_handler_t`s.
