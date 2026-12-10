@@ -7,20 +7,20 @@
 
 <!-- TOC -->
 * [Changelog](#changelog)
-  * [v0.1.0 (2026-06-30)](#v010--2026-06-30-)
-  * [v0.1.2 (2026-07-04)](#v012--2026-07-04-)
-  * [v0.2.0 (2026-07-06)](#v020--2026-07-06-)
-  * [v0.2.1 (2026-07-08)](#v021--2026-07-08-)
-  * [v0.2.2 (2026-07-10)](#v022--2026-07-10-)
-  * [v0.2.3 (2026-08-02)](#v023--2026-08-02-)
-  * [v0.2.4 (2026-08-16)](#v024--2026-08-16-)
-  * [v0.3.0 (2026-09-01)](#v030--2026-09-01-)
-  * [v0.3.1 (2026-09-06)](#v031--2026-09-06-)
-  * [v0.4.0 (2026-10-01)](#v040--2026-10-01-)
-  * [v0.4.1 (2026-10-06)](#v041--2026-10-06-)
-  * [v0.4.2 (2026-10-20)](#v042--2026-10-20-)
-  * [v0.5.0 (2026-10-20)](#v050--2026-10-20-)
-  * [v0.5.1 (TBD)](#v051--tbd-)
+    * [v0.1.0 (2026-06-30)](#v010--2026-06-30-)
+    * [v0.1.2 (2026-07-04)](#v012--2026-07-04-)
+    * [v0.2.0 (2026-07-06)](#v020--2026-07-06-)
+    * [v0.2.1 (2026-07-08)](#v021--2026-07-08-)
+    * [v0.2.2 (2026-07-10)](#v022--2026-07-10-)
+    * [v0.2.3 (2026-08-02)](#v023--2026-08-02-)
+    * [v0.2.4 (2026-08-16)](#v024--2026-08-16-)
+    * [v0.3.0 (2026-09-01)](#v030--2026-09-01-)
+    * [v0.3.1 (2026-09-06)](#v031--2026-09-06-)
+    * [v0.4.0 (2026-10-01)](#v040--2026-10-01-)
+    * [v0.4.1 (2026-10-06)](#v041--2026-10-06-)
+    * [v0.4.2 (2026-10-20)](#v042--2026-10-20-)
+    * [v0.5.0 (2026-10-20)](#v050--2026-10-20-)
+    * [v0.6.0 (TBD)](#v060--tbd-)
 <!-- TOC -->
 
 </details>
@@ -263,6 +263,18 @@
 
 ---
 
-## [v0.5.1 (TBD)](https://github.com/scalpelspace/mc_stepper/releases/tag/v0.5.1)
+## [v0.6.0 (TBD)](https://github.com/scalpelspace/mc_stepper/releases/tag/v0.6.0)
 
 - Update documentation.
+- Swap to templated CAN HAL implementation and split product specific handler
+  functions to `can_handlers.c`/`.h`.
+    - Add a return on extended CAN IDs and remote frames during processing.
+    - Move from unconditional interrupt enablement to a save and restore the
+      previous state strategy.
+    - Add DLC length checking in functions that trigger CAN HAL transmits.
+    - Remove excessive type casting.
+    - Add missing zeroing of variables.
+    - Optimize imports.
+    - Minor comment fixes.
+- Update `mc_stepper_driver` to tagged version v0.6.0.
+    - Propagate `can_driver` changes to enforce `const` on `can_rx_handler_t`s.

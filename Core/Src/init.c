@@ -9,6 +9,7 @@
 #include "init.h"
 #include "as5047p_hal_spi.h"
 #include "can.h"
+#include "can_handlers.h"
 #include "comm.h"
 #include "configuration.h"
 #include "controls.h"

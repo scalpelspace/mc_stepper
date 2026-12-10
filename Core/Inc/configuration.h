@@ -14,7 +14,7 @@
 
 // Software version: `MAJOR.MINOR.PATCH-IDENTIFIER`.
 #define MC_STEPPER_VERSION_MAJOR (0u)     // uint8_t number.
-#define MC_STEPPER_VERSION_MINOR (5u)     // uint8_t number.
+#define MC_STEPPER_VERSION_MINOR (6u)     // uint8_t number.
 #define MC_STEPPER_VERSION_PATCH (0u)     // uint8_t number.
 #define MC_STEPPER_VERSION_IDENTIFIER 'p' // ASCII character.
 

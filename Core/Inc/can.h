@@ -1,6 +1,6 @@
 /*******************************************************************************
  * @file can.h
- * @brief General STM32L432KC driver abstracting STM32 HAL: CAN.
+ * @brief General driver abstracting STM32 HAL: CAN.
  *******************************************************************************
  */
 
@@ -12,7 +12,6 @@
 #include "can_driver/can_id_allocatee.h"
 #include "mc_stepper_driver.h"
 #include "stm32l4xx_hal.h"
-#include "stm32l4xx_hal_can.h"
 
 /** STM32 port and pin configs. ***********************************************/
 
@@ -36,20 +35,14 @@ extern can_node_id_t can_node_id;
 void can_init(void);
 
 /**
+ * @brief Function prototype for custom CAN handlers, called in can_db_init().
+ */
+void can_handlers_register(void);
+
+/**
  * @brief Initialize CAN DBC.
  */
 void can_db_init(void);
-
-/**
- * @brief Apply pending stepper reconfiguration requests from the main context.
- *
- * The command_stepper_current and command_stepper_motion CAN handlers run in
- * interrupt context and only capture the request. This function performs the
- * blocking TMC2209 register updates and controls recalibration, and must be
- * polled from a scheduler task. No-op when nothing is pending or the driver is
- * not disabled.
- */
-void can_stepper_reconfig_run(void);
 
 /**
  * @brief Send uint32_t data CAN message on h_can_x with can_message_t
@@ -71,7 +64,7 @@ void can_stepper_reconfig_run(void);
  * ```
  * float signal_value = 1.0f; // Example physical value for the "state".
  * HAL_StatusTypeDef status =
- *     can_send_message_generic(&dbc_messages[0], &signal_value);
+ *     can_send_message_raw32(&HCAN, &dbc_messages[0], &signal_value);
  *
  * if (status != HAL_OK) {
  *   // Handle transmission error.

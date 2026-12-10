@@ -57,6 +57,7 @@ target_sources(${CMAKE_PROJECT_NAME} PRIVATE
         Core/Src/as5047p_hal_spi.c
         Core/Src/callbacks.c
         Core/Src/can.c
+        Core/Src/can_handlers.c
         Core/Src/comm.c
         Core/Src/controls.c
         Core/Src/init.c
