@@ -6,7 +6,7 @@
 
 /** Includes. *****************************************************************/
 
-#include "../Inc/can.h"
+#include "can.h"
 #include "configuration.h"
 #include "uid_hash48.h"
 #include <stdint.h>
