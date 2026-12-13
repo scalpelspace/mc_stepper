@@ -11,11 +11,8 @@
 #include "controls.h"
 #include "rtc.h"
 #include "tmc2209_runner.h"
-#include "uid_hash48.h"
 #include "ws2812b_hal_pwm.h"
 #include <stdint.h>
-#include <stdio.h>
-#include <stdlib.h>
 
 /** Private variables. ********************************************************/
 
