@@ -21,6 +21,7 @@
     * [v0.4.2 (2026-10-20)](#v042--2026-10-20-)
     * [v0.5.0 (2026-10-20)](#v050--2026-10-20-)
     * [v0.5.1 (2026-12-13)](#v051--2026-12-13-)
+    * [v0.6.0 (TBD)](#v060--tbd-)
 <!-- TOC -->
 
 </details>
@@ -278,3 +279,10 @@
     - Minor comment fixes.
 - Update `mc_stepper_driver` to tagged version v0.4.0.
     - Propagate `can_driver` changes to enforce `const` on `can_rx_handler_t`s.
+
+---
+
+## [v0.6.0 (TBD)](https://github.com/scalpelspace/mc_stepper/releases/tag/v0.6.0)
+
+- Update `arm_gcc_build.yaml` workflow file to name firmware files by commit hash
+  and attach versioned firmware files to releases.
